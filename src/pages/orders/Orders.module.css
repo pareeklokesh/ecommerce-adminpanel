@@ -1,0 +1,14 @@
+.pageTitle { font-size: 24px; font-weight: 700; margin-bottom: 4px; }
+.pageSub { color: var(--text-muted); margin-bottom: 20px; }
+.tableWrap { overflow-x: auto; }
+.table { width: 100%; border-collapse: collapse; }
+.table th { text-align: left; font-size: 11px; font-weight: 600; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em; padding: 10px 12px; border-bottom: 1px solid var(--border); }
+.table td { padding: 13px 12px; border-bottom: 1px solid var(--border); vertical-align: middle; font-size: 13px; }
+.table tr:last-child td { border-bottom: none; }
+.orderId { font-family: monospace; font-weight: 700; font-size: 12px; background: var(--bg); padding: 3px 8px; border-radius: 5px; }
+.amount { font-weight: 700; color: var(--primary); }
+.address { max-width: 160px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--text-muted); font-size: 12px; }
+.date { color: var(--text-muted); font-size: 12px; }
+.badge { padding: 4px 10px; border-radius: 20px; font-size: 11px; font-weight: 600; text-transform: capitalize; }
+.select { padding: 6px 10px; border: 1px solid var(--border); border-radius: 6px; font-size: 12px; background: var(--bg); color: var(--text); cursor: pointer; }
+.loading, .empty { text-align: center; padding: 40px; color: var(--text-muted); }

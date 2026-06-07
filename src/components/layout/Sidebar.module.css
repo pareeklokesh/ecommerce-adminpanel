@@ -1,0 +1,52 @@
+.sidebar {
+  width: var(--sidebar-w);
+  height: 100vh;
+  background: var(--bg-white);
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  left: 0; top: 0;
+  z-index: 100;
+}
+.logo {
+  display: flex; align-items: center; gap: 10px;
+  padding: 20px 20px 16px;
+  border-bottom: 1px solid var(--border);
+}
+.logoIcon {
+  width: 32px; height: 32px;
+  background: var(--primary);
+  color: #fff;
+  border-radius: 8px;
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Syne', sans-serif;
+  font-weight: 800; font-size: 16px;
+}
+.logoText { font-family: 'Syne', sans-serif; font-weight: 700; font-size: 16px; }
+.nav { flex: 1; padding: 12px 12px; display: flex; flex-direction: column; gap: 2px; }
+.navItem {
+  display: flex; align-items: center; gap: 10px;
+  padding: 10px 12px; border-radius: 8px;
+  color: var(--text-muted); font-weight: 500;
+  transition: all 0.15s;
+}
+.navItem:hover { background: var(--bg); color: var(--text); }
+.active { background: var(--primary-light) !important; color: var(--primary) !important; font-weight: 600; }
+.bottom { padding: 12px; border-top: 1px solid var(--border); }
+.adminInfo { display: flex; align-items: center; gap: 10px; padding: 8px 0 12px; }
+.avatar {
+  width: 34px; height: 34px; border-radius: 50%;
+  background: var(--primary); color: #fff;
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 700; font-size: 14px; flex-shrink: 0;
+}
+.adminName { font-weight: 600; font-size: 13px; }
+.adminEmail { font-size: 11px; color: var(--text-muted); }
+.logoutBtn {
+  width: 100%; display: flex; align-items: center; gap: 8px;
+  padding: 9px 12px; border-radius: 8px; border: 1px solid var(--border);
+  background: transparent; color: var(--text-muted); font-size: 13px; font-weight: 500;
+  transition: all 0.15s;
+}
+.logoutBtn:hover { background: #fee2e2; color: #dc2626; border-color: #fca5a5; }
